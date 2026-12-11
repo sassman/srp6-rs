@@ -1,6 +1,6 @@
 [package]
 name = "srp6"
-version = "1.0.0-rc.1"
+version = "1.0.0-rc.2"
 authors = ["Sven Kanoldt <sven@d34dl0ck.me>"]
 repository = "https://github.com/sassman/srp6-rs"
 categories = ["cryptography"]
